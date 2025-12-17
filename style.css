@@ -1,0 +1,13 @@
+body { font-family: Arial; background: #f5f5f5; }
+.container { max-width: 800px; margin: 40px auto; background: white;
+padding: 30px; border-radius: 12px; }
+
+.profiilikuva {
+    width: 150px;        /* Voit muuttaa kokoa */
+    border-radius: 10px; /* Pyöristetyt kulmat */
+    position: absolute;
+    top: 20px;
+    right: 80px;
+    object-fit: cover;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
